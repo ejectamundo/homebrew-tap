@@ -3,7 +3,9 @@
 Homebrew formula for [Ejectamundo](https://github.com/ejectamundo/ejectamundo), a menu bar eject button that only appears when something is ejectable.
 
 ```bash
-brew install ejectamundo/tap/ejectamundo
+brew tap ejectamundo/tap
+brew trust ejectamundo/tap
+brew install ejectamundo
 brew services start ejectamundo
 ```
 
