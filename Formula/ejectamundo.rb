@@ -1,8 +1,8 @@
 class Ejectamundo < Formula
   desc "Menu bar eject button that only appears when something is ejectable"
   homepage "https://github.com/ejectamundo/ejectamundo"
-  url "https://github.com/ejectamundo/ejectamundo/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "7f0e3b3e2f8c7795e20cf0ba7eebc3cfc5b4dc24b3afb1e7ee69921b9100a46c"
+  url "https://github.com/ejectamundo/ejectamundo/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "8b5cdd2e24e16b7e859c63747a5692b711df019df601fc91f11750caa18b0b75"
   license "MIT"
   head "https://github.com/ejectamundo/ejectamundo.git", branch: "main"
 
